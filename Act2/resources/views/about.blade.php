@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>about</title>
+</head>
+<body>
+    <a href="{{ route('home') }}">Home</a>
+    <a href="{{ route('about') }}">About</a>    
+    <a href="{{ route('contact') }}">Contact</a>
+    <a href="{{ route('login') }}">Login</a>
+    <h1 style="color:darkkhaki">About Us</h1>
+    <p>Welcome to our Laravel website! We are passionate about web development and creating amazing applications using the Laravel framework.</p>
+    <p>Feel free to explore our website and learn more about our services, projects, and expertise in Laravel development.</p>
+    
+</body>
+</html>
